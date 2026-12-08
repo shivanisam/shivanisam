@@ -18,4 +18,4 @@ I'm Shivani Naikoti. I enjoy building backend platforms and AI-powered applicati
 
 ### 📫 Let’s Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin)](https://www.linkedin.com/in/shivaninaikoti/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin)](https://www.linkedin.com/in/shivaninaikoti/) [![Email](https://img.shields.io/badge/Email-shivaninaikoti7%40gmail.com-red)](mailto:shivaninaikoti7@gmail.com)
